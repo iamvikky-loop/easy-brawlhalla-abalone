@@ -186,6 +186,6 @@ Use the button in the Quick Start section.
 
 ---
 
-*Brawlhalla · Updated 2026-12-31 · Shared under the MIT License*
+*Brawlhalla · Updated 2027-01-01 · Shared under the MIT License*
 
-<!-- updated 2026-12-31 -->
+<!-- updated 2027-01-01 -->
